@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emiliya Sivankova | Websites built and launched for you</title>
+<meta name="description" content="I design, build and launch websites for small businesses, domain and all.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Inter+Tight:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F6F1EA;--ink:#1B1B1F;--muted:#4A4650;--coral:#E85D3F;--green:#2F6F5E;--purple:#5B4BC4;--card:#fff}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{background:var(--bg);color:var(--ink);font-family:'DM Sans',system-ui,sans-serif;line-height:1.5;overflow-x:hidden}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:24px 0}
+.logo{font-weight:700;font-size:18px;text-decoration:none}
+.navlinks{display:flex;gap:24px;font-size:15px}
+.navlinks a{text-decoration:none;color:var(--muted)}
+.navlinks a:hover{color:var(--ink)}
+header{position:relative;padding:72px 0 96px}
+.blob{position:absolute;border-radius:50%;z-index:-1}
+.tag{font-size:14px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin-bottom:20px}
+h1{font-family:'Inter Tight',sans-serif;font-size:clamp(44px,7vw,84px);line-height:1.02;letter-spacing:-.02em;max-width:900px;margin-bottom:24px}
+.lead{font-size:clamp(18px,2.2vw,22px);color:var(--muted);max-width:620px;margin-bottom:36px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:15px 28px;border-radius:999px;font-weight:700;text-decoration:none;font-size:16px}
+.btn.dark{background:var(--ink);color:#fff}
+.btn.line{border:2px solid var(--ink)}
+section{padding:72px 0}
+h2{font-family:'Inter Tight',sans-serif;font-size:clamp(32px,4.5vw,48px);letter-spacing:-.02em;margin-bottom:12px}
+.sub{color:var(--muted);font-size:18px;margin-bottom:40px;max-width:620px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+.work{background:var(--card);border-radius:22px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+a.work:hover{transform:translateY(-4px);box-shadow:0 20px 40px rgba(0,0,0,.08)}
+.shot{height:200px;padding:22px 22px 0;display:flex;align-items:flex-end}
+.mini{background:#fff;border-radius:10px 10px 0 0;width:100%;height:100%;box-shadow:0 -4px 20px rgba(0,0,0,.08);overflow:hidden}
+.mbar{height:20px;background:#EEE9E2;display:flex;align-items:center;gap:5px;padding:0 9px}
+.mbar i{width:6px;height:6px;border-radius:50%;background:#CFC7BC;display:block}
+.mhero{margin:12px;height:70px;border-radius:8px}
+.mrow{display:flex;gap:8px;margin:0 12px}.mrow div{flex:1;height:50px;background:#F3EEE7;border-radius:6px}
+.wbody{padding:22px 24px 26px}
+.wtype{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:8px}
+.wbody h3{font-size:22px;margin-bottom:8px}
+.wbody p{color:var(--muted);font-size:15.5px;margin-bottom:14px}
+.wlink{font-weight:700;font-size:15px}
+.svc{background:var(--card);border-radius:22px;padding:32px 28px;display:flex;flex-direction:column}
+.svc .dot{width:14px;height:14px;border-radius:50%;margin-bottom:18px}
+.svc h3{font-size:22px;margin-bottom:6px}
+.price{font-family:'Inter Tight',sans-serif;font-size:40px;margin-bottom:6px}
+.days{color:var(--muted);font-size:15px;margin-bottom:18px}
+.svc ul{list-style:none;font-size:15.5px;color:var(--muted)}
+.svc li{padding:7px 0;border-top:1px solid #EEE9E2}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+.step{border-top:2px solid var(--ink);padding-top:18px}
+.step b{display:block;font-size:14px;letter-spacing:.1em;color:var(--coral);margin-bottom:8px}
+.step h3{font-size:20px;margin-bottom:6px}
+.step p{color:var(--muted);font-size:15.5px}
+.cta{background:var(--ink);color:#fff;border-radius:28px;padding:64px 40px;text-align:center;position:relative;overflow:hidden}
+.cta h2{color:#fff}
+.cta p{color:#CFCAD4;font-size:18px;margin:0 auto 32px;max-width:520px}
+.cta .btn.dark{background:#fff;color:var(--ink)}
+.cta .btn.line{border-color:#fff;color:#fff}
+.cta .btns{justify-content:center}
+footer{padding:40px 0;color:var(--muted);font-size:14px;text-align:center}
+@media(max-width:600px){.navlinks{display:none}header{padding:40px 0 64px}section{padding:56px 0}.cta{padding:48px 24px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><a class="logo" href="/">Emiliya Sivankova</a>
+<div class="navlinks"><a href="#work">Work</a><a href="#services">Services</a><a href="#how">How it works</a><a href="#contact">Contact</a></div></nav>
+
+<header>
+<div class="blob" style="right:-200px;top:-120px;width:620px;height:620px;background:var(--coral);opacity:.12"></div>
+<div class="blob" style="right:180px;top:300px;width:340px;height:340px;background:var(--purple);opacity:.10"></div>
+<div class="tag">Websites, domain and all</div>
+<h1>Your website, built and launched for you.</h1>
+<p class="lead">I design, build and launch websites for small businesses. You tell me about your business, I hand you a site that's live on your domain and ready to go. No tech headaches.</p>
+<div class="btns"><a class="btn dark" href="#contact">Get a website</a><a class="btn line" href="#work">See my work</a></div>
+</header>
+</div>
+
+<section id="work"><div class="wrap">
+<h2>Recent work</h2>
+<p class="sub">Every site designed, built and launched by me.</p>
+<div class="grid">
+ <a class="work" href="https://emiliyasivankova.co.uk" target="_blank" rel="noopener">
+  <div class="shot" style="background:#F9E1DA"><div class="mini"><div class="mbar"><i></i><i></i><i></i></div><div class="mhero" style="background:linear-gradient(135deg,var(--coral),#F29B84)"></div><div class="mrow"><div></div><div></div><div></div></div></div></div>
+  <div class="wbody"><div class="wtype" style="color:var(--coral)">Brand website</div><h3>Socials by Emi</h3>
+  <p>Business website for a social media manager, with clear service sections and an easy way to get in touch.</p><span class="wlink">Visit site →</span></div>
+ </a>
+ <a class="work" href="https://theticketstubdiaries.com" target="_blank" rel="noopener">
+  <div class="shot" style="background:#E2DDF6"><div class="mini"><div class="mbar"><i></i><i></i><i></i></div><div class="mhero" style="background:linear-gradient(135deg,var(--purple),#8E82E0)"></div><div class="mrow"><div></div><div></div></div></div></div>
+  <div class="wbody"><div class="wtype" style="color:var(--purple)">Blog</div><h3>The Ticket Stub Diaries</h3>
+  <p>A musical theatre review blog, designed around easy reading and browsing on desktop and mobile.</p><span class="wlink">Visit site →</span></div>
+ </a>
+ <div class="work">
+  <div class="shot" style="background:#D7E6E0"><div class="mini"><div class="mbar"><i></i><i></i><i></i></div><div class="mhero" style="background:linear-gradient(135deg,var(--green),#5E9C88)"></div><div class="mrow"><div></div><div></div><div></div></div></div></div>
+  <div class="wbody"><div class="wtype" style="color:var(--green)">Redesign concept</div><h3>Fight director portfolio</h3>
+  <p>A redesign concept moving a fight director's Squarespace site to a faster custom build, with a cleaner layout for his work and credentials.</p><span class="wlink" style="color:var(--muted)">Concept</span></div>
+ </div>
+</div>
+</div></section>
+
+<section id="services"><div class="wrap">
+<h2>Services</h2>
+<p class="sub">Simple packages, fixed prices. Domain cost is separate and always in your name.</p>
+<div class="grid">
+ <div class="svc"><div class="dot" style="background:var(--coral)"></div><h3>One-Page Website</h3><div class="price">$200</div><div class="days">Live in 3 days</div>
+ <ul><li>Single scrolling page</li><li>Mobile-friendly design</li><li>Set up on your domain</li><li>Contact links and basic SEO</li><li>One round of revisions</li></ul></div>
+ <div class="svc"><div class="dot" style="background:var(--green)"></div><h3>Business Website</h3><div class="price">$400</div><div class="days">Live in 5 working days</div>
+ <ul><li>Up to 5 pages</li><li>Contact form to your inbox</li><li>Set up on your domain</li><li>Basic SEO</li><li>Two rounds of revisions</li></ul></div>
+ <div class="svc"><div class="dot" style="background:var(--purple)"></div><h3>Website + Copywriting</h3><div class="price">$700</div><div class="days">Live in 7 working days</div>
+ <ul><li>Everything in Business Website</li><li>All website text written for you</li><li>Copy that turns visitors into customers</li><li>English, Spanish or Russian</li><li>Bilingual sites available</li></ul></div>
+</div>
+</div></section>
+
+<section id="how"><div class="wrap">
+<h2>How it works</h2>
+<p class="sub">You never touch anything technical.</p>
+<div class="steps">
+ <div class="step"><b>01</b><h3>Tell me about your business</h3><p>A quick chat or questionnaire about what you do and what you need.</p></div>
+ <div class="step"><b>02</b><h3>Send your content</h3><p>Logo, photos and text. Or choose copywriting and I'll write it for you.</p></div>
+ <div class="step"><b>03</b><h3>I design and build</h3><p>You review it and we make tweaks until it's right.</p></div>
+ <div class="step"><b>04</b><h3>Your site goes live</h3><p>Launched on your domain and handed over, ready to bring in customers.</p></div>
+</div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<div class="cta">
+<h2>Ready for your website?</h2>
+<p>Tell me a bit about your business and I'll get back to you within 24 hours.</p>
+<div class="btns"><a class="btn dark" href="mailto:em.sivankova@gmail.com?subject=Website%20enquiry">Email me</a></div>
+</div>
+</div></section>
+
+<footer>© 2026 Emiliya Sivankova · English, Español, Русский</footer>
+</body>
+</html>
